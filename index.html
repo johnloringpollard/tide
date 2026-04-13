@@ -51,13 +51,20 @@
               <input id="dateInput" type="date" class="p-2 mt-2 w-full rounded-2xl border border-slate-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" />
             </label>
 
-            <div class="grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-end">
-              <button id="prevDayBtn" class="w-full sm:w-auto rounded-2xl px-4 py-3 bg-white border border-slate-300 text-slate-700 font-medium hover:bg-slate-50">← Previous day</button>
-              <button id="nextDayBtn" class="w-full sm:w-auto rounded-2xl px-4 py-3 bg-indigo-600 text-white font-medium hover:bg-indigo-700 shadow">Next day →</button>
-              <button id="todayLikeBtn" class="w-full sm:w-auto rounded-2xl px-4 py-3 bg-slate-900 text-white font-medium hover:bg-slate-800">Jump to today</button>
+            <div class="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap sm:items-end sm:gap-3">
+              <button id="prevDayBtn" class="w-full sm:w-auto rounded-2xl px-3 sm:px-4 py-3 bg-white border border-slate-300 text-slate-700 font-medium hover:bg-slate-50">
+                <span class="sm:hidden">Prev day</span>
+                <span class="hidden sm:inline">← Previous day</span>
+              </button>
+              <button id="nextDayBtn" class="w-full sm:w-auto rounded-2xl px-3 sm:px-4 py-3 bg-indigo-600 text-white font-medium hover:bg-indigo-700 shadow">
+                <span class="sm:hidden">Next day</span>
+                <span class="hidden sm:inline">Next day →</span>
+              </button>
+              <button id="todayLikeBtn" class="w-full sm:w-auto rounded-2xl px-3 sm:px-4 py-3 bg-slate-900 text-white font-medium hover:bg-slate-800">
+                <span class="sm:hidden">Today</span>
+                <span class="hidden sm:inline">Jump to today</span>
+              </button>
             </div>
-
-
 
           </div>
 
